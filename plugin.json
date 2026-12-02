@@ -24,11 +24,13 @@
       },
       {
         "name": "create_notebook",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["plugin_data_mutation"]
       },
       {
         "name": "ask",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       }
     ],
     "ui": {
